@@ -2,80 +2,136 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F5F7FA">
+    android:background="#F5F7FA"
+    android:fillViewport="true">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:gravity="center"
-        android:padding="25dp">
+        android:padding="24dp"
+        android:gravity="center_horizontal">
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="RESULT DETAILS"
-            android:textSize="16sp" />
+            android:text="STUDENT PROFILE"
+            android:textColor="#263A65"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Student Profile"
-            android:textSize="30sp"
-            android:textStyle="bold"
+            android:text="Enter your details to create your profile"
+            android:textColor="#666666"
+            android:textSize="14sp"
+            android:layout_marginBottom="28dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Full Name"
             android:textColor="#263A65"
-            android:layout_marginBottom="30dp"/>
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginBottom="5dp"/>
 
         <EditText
             android:id="@+id/nameInput"
             android:layout_width="match_parent"
             android:layout_height="55dp"
-            android:hint="Enter Your Name"
+            android:hint="Enter your full name"
             android:padding="12dp"
-            android:backgroundTint="#263A65"
-            android:inputType="textPersonName"/>
+            android:backgroundTint="#6C4CE8"
+            android:inputType="textPersonName"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="college"
+            android:textColor="#263A65"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginBottom="5dp"/>
 
         <EditText
             android:id="@+id/collegeInput"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:layout_height="55dp"
+            android:hint="Enter your college name"
             android:padding="12dp"
-            android:hint="Enter college name"
-            android:inputType="text" />
+            android:backgroundTint="#6C4CE8"
+            android:inputType="text"
+            android:layout_marginBottom="12dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="branch"
+            android:textColor="#263A65"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginBottom="5dp"/>
+
 
         <EditText
             android:id="@+id/branchInput"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Enter Your Branch"
+            android:layout_height="55dp"
+            android:hint="Enter your branch"
             android:padding="12dp"
-            android:backgroundTint="#263B65"/>
+            android:backgroundTint="#6C4CE8"
+            android:inputType="text"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="course"
+            android:textColor="#263A65"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginBottom="5dp"/>
 
         <EditText
             android:id="@+id/courseInput"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Enter Your Course"
+            android:layout_height="55dp"
+            android:hint="Enter your course"
             android:padding="12dp"
-            android:backgroundTint="#263B65"/>
+            android:backgroundTint="#6C4CE8"
+            android:inputType="text"
+            android:layout_marginBottom="12dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="cgpa"
+            android:textColor="#263A65"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginBottom="5dp"/>
 
         <EditText
             android:id="@+id/resultText"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Enter Your Result (CGPA)"
+            android:layout_height="55dp"
+            android:hint="Enter your CGPA"
             android:padding="12dp"
-            android:textColor="#263A65"/>
-
+            android:backgroundTint="#6C4CE8"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="24dp"/>
 
         <Button
             android:id="@+id/submitButton"
             android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:text="Submit"
-            android:textSize="18sp"
-            android:layout_marginTop="25dp"
-            android:backgroundTint="#263A65"/>
-
+            android:layout_height="84dp"
+            android:backgroundTint="#6C4CE8"
+            android:text="Save Profile"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
 
     </LinearLayout>
 

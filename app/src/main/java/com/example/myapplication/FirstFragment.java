@@ -33,23 +33,27 @@ public class FirstFragment extends Fragment {
         binding.submitButton.setOnClickListener(v -> {
 
             String name = binding.nameInput.getText().toString().trim();
-            String college = binding.courseInput.getText().toString().trim();
-            String course = binding.submitButton.getText().toString().trim();
+            String college = binding.collegeInput.getText().toString().trim();
+            String branch = binding.branchInput.getText().toString().trim();
+            String course = binding.courseInput.getText().toString().trim();
+            String cgpa = binding.resultText.getText().toString().trim();
 
-            String branch = "";
-            if (name.isEmpty() || college.isEmpty() || branch.isEmpty() || course.isEmpty()) {
+            if (name.isEmpty() || college.isEmpty() ||
+                    branch.isEmpty() || course.isEmpty() ||
+                    cgpa.isEmpty()) {
 
                 Toast.makeText(requireContext(),
                         "Please fill all details",
                         Toast.LENGTH_SHORT).show();
 
             } else {
-                
+
                 Toast.makeText(requireContext(),
-                        "Profile Saved!\nName: " + name
-                                + "\nCollege: " + college
-                                +"\nBranch:  " +Branch
-                                + "\nCourse: " + course,
+                        "Profile Saved!\nName: " + name +
+                                "\nCollege: " + college +
+                                "\nBranch: " + branch +
+                                "\nCourse: " + course +
+                                "\nCGPA: " + cgpa,
                         Toast.LENGTH_LONG).show();
             }
         });
